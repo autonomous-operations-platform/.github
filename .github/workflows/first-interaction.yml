@@ -7,6 +7,9 @@ name: First-time contributors
 on:
   issues:
     types: [opened]
+  # zizmor: ignore[dangerous-triggers]
+  # Safe: no step checks out or executes PR head code; only posts a welcome
+  # comment via an App token. See GitHub Security Lab "preventing pwn requests".
   pull_request_target:
     types: [opened]
 
